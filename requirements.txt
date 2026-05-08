@@ -1,0 +1,10 @@
+streamlit
+fpdf
+matplotlib
+python-docx
+python-dotenv
+reportlab
+openai
+langchain
+pandas
+numpy
